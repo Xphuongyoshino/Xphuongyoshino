@@ -1,19 +1,19 @@
 <img src="./banner.svg" alt="Hi there, I'm Phuong - Business Analyst" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Phuong-DDF3EC?style=flat-square&labelColor=0F766E)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contact-DDF3EC?style=flat-square&labelColor=0F766E)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Đặng_Xuân_Phương-DDF3EC?style=flat-square&labelColor=0F766E)](https://www.linkedin.com/in/dxp2610/)
 
-## Currently working on
+## About me
 
-**[Project name](https://github.com/YOUR_USERNAME/YOUR_REPO)** — one sentence: who it is for and what it solves.
+I'm **Đặng Xuân Phương**, a Business Analyst based in Ho Chi Minh City, Vietnam.
 
-Two or three sentences on your approach, your role and the result.
+I work between users and development teams: understanding what people need, then turning it into specs that are clear enough to build from.
 
 ## What I do
 
 - Product and market research
 - Wireframes and use case analysis
 - Requirements documents for development teams
+- Product demos and user training
 
 ## GitHub at a glance
 
